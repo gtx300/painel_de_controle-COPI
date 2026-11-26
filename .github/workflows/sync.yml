@@ -1,0 +1,28 @@
+name: Sincronizar com Equipe
+
+on:
+  schedule:
+    # Roda todo dia às 03:00 UTC (00:00 horário de Brasília)
+    - cron: '0 3 * * *'
+  workflow_dispatch: # Permite sincronizar manualmente clicando em um botão
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório pessoal
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Puxar atualizações da equipe
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add equipe https://github.com/EQUIPE-ROCKET-TECH/emap-cco-frontend-main.git
+          git fetch equipe
+          git merge equipe/main --allow-unrelated-histories -X theirs -m "chore: sincronizar com repositório da equipe"
+          git push origin main
