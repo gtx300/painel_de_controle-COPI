@@ -1,0 +1,436 @@
+/* RESPONSIVIDADE - TELAS VERTICAIS E TABLETS (<= 1200px) */
+
+@media (max-width: 1200px),
+(orientation: portrait) and (max-width: 1200px) {
+
+  .barra-lateral {
+
+    width: 195px;
+
+    padding: 20px 10px 16px;
+
+  }
+
+  .conteudo-principal {
+
+    margin-left: 195px;
+
+    padding-inline: 18px;
+
+    max-width: calc(100vw - 195px);
+
+  }
+
+  .grade-indicadores,
+  .grade-esteira,
+  .grade-bercos {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+  }
+
+  .indicador--alerta .indicador__icone {
+
+    display: grid;
+
+  }
+
+  .indicador--alerta {
+
+    min-height: 190px;
+
+  }
+
+  .grade-paineis {
+
+    grid-template-columns: minmax(0, 1fr) minmax(260px, .8fr);
+
+  }
+
+  .distribuicao {
+
+    flex-direction: column;
+
+  }
+
+  .legenda {
+
+    width: 100%;
+
+  }
+
+}
+
+/* RESPONSIVIDADE - MOBILE E TELAS PEQUENAS (<= 768px) */
+
+@media (max-width: 768px) {
+
+  .barra-lateral {
+
+    width: 68px;
+
+    padding: 16px 8px;
+
+    align-items: center;
+
+  }
+
+  .marca {
+
+    padding: 0 0 22px;
+    justify-content: center;
+
+  }
+
+  .marca>span:last-child,
+
+  .menu__link {
+
+    font-size: 0;
+
+  }
+
+  .menu__link {
+
+    width: 48px;
+
+    height: 46px;
+
+    justify-content: center;
+
+    padding: 0;
+
+  }
+
+  .menu__link span {
+
+    font-size: 20px;
+
+  }
+
+  .barra-lateral__rodape {
+
+    padding: 14px 0 0;
+
+    justify-content: center;
+
+  }
+
+  .barra-lateral__rodape div {
+
+    display: none;
+
+  }
+
+  .conteudo-principal {
+
+    margin-left: 68px;
+
+    padding-inline: 14px;
+
+  }
+
+  .cabecalho {
+
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    padding: 20px 0;
+
+    gap: 14px;
+
+  }
+
+  .usuario {
+
+    align-self: flex-end;
+
+  }
+
+  .grade-paineis {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .painel--ultimas-movimentacoes,
+
+  .painel--fluxo {
+
+    grid-column: auto;
+
+  }
+
+  .distribuicao {
+
+    flex-direction: row;
+
+  }
+
+  .grade-configuracoes {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .grade-indicadores,
+  .grade-esteira,
+  .grade-bercos {
+
+    grid-template-columns: 1fr !important;
+
+  }
+
+}
+
+/* RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 560px) {
+
+  .conteudo-principal {
+
+    padding-inline: 10px;
+
+  }
+
+  h1 {
+
+    font-size: 20px;
+
+    line-height: 1.3;
+
+  }
+
+  .usuario {
+
+    width: 100%;
+
+    justify-content: flex-start;
+
+  }
+
+  .usuario__data {
+
+    margin-right: auto;
+
+  }
+
+  .filtros {
+
+    padding: 12px;
+
+    gap: 10px;
+
+  }
+
+  .filtros label {
+
+    min-width: calc(50% - 6px);
+
+  }
+
+  .filtros .botao {
+
+    flex: 1;
+
+  }
+
+  .grade-indicadores,
+
+  .grade-indicadores--tres-colunas {
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 9px;
+
+  }
+
+  .indicador {
+
+    padding: 13px;
+
+  }
+
+  .indicador__valor {
+
+    font-size: 25px;
+
+  }
+
+  .grade-paineis {
+
+    gap: 10px;
+
+  }
+
+  .painel {
+
+    padding: 13px;
+
+  }
+
+  .painel__grafico {
+
+    height: 200px;
+
+  }
+
+  .distribuicao {
+
+    flex-direction: column;
+
+  }
+
+  .legenda {
+
+    width: 100%;
+
+  }
+
+  .secao__introducao {
+
+    align-items: flex-start;
+
+    flex-direction: column;
+
+  }
+
+  .relatorio {
+
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+
+  }
+
+  .relatorio__acao {
+
+    margin-left: 56px;
+
+  }
+
+  .rodape {
+
+    flex-direction: column;
+
+  }
+
+}
+
+.relatorio[hidden] {
+
+  display: none;
+
+}
+
+@media (max-width: 900px) {
+  .grade-paineis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1200px),
+(orientation: portrait) and (max-width: 1200px) {
+  #page-overview .grade-indicadores--executivo,
+  .grade-indicadores {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+  .grade-bercos {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+  #page-overview .grade-esteira,
+  .grade-esteira {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 14px !important;
+  }
+  #page-overview .grade-paineis--graficos {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  #page-overview .grade-indicadores--executivo,
+  .grade-indicadores,
+  .grade-bercos,
+  #page-overview .grade-esteira,
+  .grade-esteira {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+  .visao-geral__cabecalho {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  .berco {
+    padding: 16px !important;
+  }
+}
+
+/* =========================================================
+   RESPONSIVIDADE: FLUXOS OPERACIONAIS
+========================================================= */
+@media (max-width: 1200px),
+(orientation: portrait) and (max-width: 1200px) {
+  .fluxos-operacionais__cabecalho {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .fluxos-operacionais__abas {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .fluxo-etapas {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 8px !important;
+  }
+  .fluxo-seta {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .fluxos-operacionais {
+    padding: 12px 14px;
+  }
+  .fluxos-operacionais__abas {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 12px;
+    padding: 4px;
+  }
+  .fluxo-aba-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 6px 8px;
+    font-size: 0.72rem;
+  }
+  .fluxo-etapas {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+  .fluxo-etapa {
+    padding: 8px;
+  }
+  .fluxo-rodape {
+    gap: 6px;
+  }
+  .fluxo-badge {
+    font-size: 0.68rem;
+    padding: 2px 7px;
+  }
+}
+
+@media (max-width: 440px) {
+  .fluxo-etapas {
+    grid-template-columns: 1fr !important;
+  }
+}
